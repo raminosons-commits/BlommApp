@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "898767322578",
+    "project_id": "bloom-fba7d",
+    "storage_bucket": "bloom-fba7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898767322578:android:b94f3aa44207adf2461c0b",
+        "android_client_info": {
+          "package_name": "first.app.bloomapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "898767322578-tij5h480ct566h3va4vt2jeebn7ehtgf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "first.app.bloomapp",
+            "certificate_hash": "8f29393420271eb0eecb0f7ca1cc88b00a1f6068"
+          }
+        },
+        {
+          "client_id": "898767322578-bon2ge014ggb7klue8obppblnmhfjchd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPgzoOEwi7iXMxaTR7QPm8_QmDLVm0tSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "898767322578-bon2ge014ggb7klue8obppblnmhfjchd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
